@@ -1,2 +1,16 @@
-# bus-pass-application
-Developed an Online Bus Pass Application using Flutter for Android and SQL for database management. The app allows users to register, apply, renew, and track bus passes digitally. It includes secure login, document upload, admin approval system, and digital pass generation, reducing paperwork and improving efficiency.
+# buspass
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
